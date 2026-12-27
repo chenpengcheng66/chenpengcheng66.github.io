@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陈鹏程 — Academic Homepage</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="top-accent"></div>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="#home" class="site-brand">Computers & Geosciences</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home" data-route="home">Home</a>
+        <a href="#publications" data-route="publications">Publications</a>
+        <!-- <a href="#research" data-route="research">Research</a> -->
+        <!-- <a href="#cv" data-route="cv">CV</a> -->
+        <a href="#contact" data-route="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="avatar-wrap">
+        <img src="./assets/chen1.jpg" alt="Pengcheng CHEN"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <span class="avatar-fallback" style="display:none;">PC</span>
+      </div>
+      <div class="sidebar-meta">
+        <div class="author-name">Pengcheng CHEN</div>
+        <div class="author-role">Lecturer<br />Southwest Petroleum University</div>
+      </div>
+      <button type="button" class="follow-toggle" id="followToggle">Follow</button>
+      <ul class="author-links" id="authorLinks">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Chengdu, China</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:chenpengcheng66@outlook.com">Email</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          <a href="https://github.com/chenpengcheng66" target="_blank" rel="noopener">GitHub</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <a href="https://chenpengcheng66.github.io/" target="_blank" rel="noopener">Website</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9L12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/><path d="M22 9v6"/></svg>
+          <a href="https://scholar.google.com.hk/citations?user=zns2BjIAAAAJ&hl=zh-CN" target="_blank" rel="noopener">Google Scholar</a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Dynamic Content -->
+    <main class="content">
+      <!-- HOME -->
+      <section id="page-home" class="page-section active">
+        <h1 class="page-title">About Me</h1>
+        <p>
+          I am currently a <strong>Lecturer</strong> at the School of Computer Science and Software Engineering,
+          <strong>Southwest Petroleum University (SWPU)</strong> in Chengdu, China.
+        </p>
+
+        <p>
+          Right now, my work mainly goes in two directions. One is about processing subbottom profiler data — things like denoising, 
+          signature detecting, and horizon picking. Lately, I’ve been especially focused on identifying those hyperbola-shaped signatures 
+          that show up in the data. The other direction is more on the science side, looking into scientific problems related to back-arc basins. 
+          At the moment, my main study area is the Parece Vela Basin.
+        </p>
+
+        <p>
+          Outside of research, I’m into Gunpla, TCG, sneakers, Liverpool FC, hunting World Heritage, and playing tennis casually. 
+          I get excited whenever there’s something new and unknown to explore. 
+        </p>
+
+
+        <div class="callout">
+          My research sits at the intersection of <strong>image processing for geophysics</strong>,
+          <strong>acoustic signal analysis</strong>, and <strong>high-performance computing (GPU/CUDA)</strong>.
+        </div>
+
+        <h2 class="section-heading">Academic Experience</h2>
+        <ul class="info-list">
+          <li class="info-item">
+            <div class="info-item-header">
+              <span>Southwest Petroleum University</span>
+              <span class="info-date">Aug. 2025 – Present</span>
+            </div>
+            <div class="info-sub">Lecturer, School of Computer Science and Software Engineering · Chengdu, China</div>
+          </li>
+          <li class="info-item">
+            <div class="info-item-header">
+              <span>University of Electronic Science and Technology of China</span>
+              <span class="info-date">Jul. 2020 – Aug. 2021</span>
+            </div>
+            <div class="info-sub">Research Associate, School of Resources and Environment · Chengdu, China</div>
+            <div class="info-sub">Advisor: 
+              <a href="https://faculty.uestc.edu.cn/huawang/zh_CN/index/306843/list/index.htm" target="_blank" rel="noopener">Prof. Hua Wang</a>
+            </div>
+          </li>
+        </ul>
+
+        <h2 class="section-heading">Education</h2>
+        <ul class="info-list">
+          <li class="info-item">
+            <div class="info-item-header">
+              <span>Sun Yat-Sen University — Ph.D. in Geophysics</span>
+              <span class="info-date">2021 – 2025</span>
+            </div>
+            <div class="info-sub">Zhuhai, China · Advisor: 
+              <a href="https://gs.sysu.edu.cn/teacher/LuShaoping" target="_blank" rel="noopener">Prof. Shaoping Lu</a>
+              · Co-advisor: 
+              <a href="https://gs.sysu.edu.cn/teacher/CaiChen" target="_blank" rel="noopener">Assoc. Prof. Chen Cai</a>
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="info-item-header">
+              <span>Southwest Petroleum University — M.S.E. in Software Engineering</span>
+              <span class="info-date">2017 – 2020</span>
+            </div>
+            <div class="info-sub">Chengdu, China · Advisor: 
+              <a href="https://mtubpeng1.github.io" target="_blank" rel="noopener">Prof. Bo Peng </a>
+              · Co-advisor: 
+              <a href="https://zqswpu.github.io" target="_blank" rel="noopener">Assoc. Prof. Quan Zhang</a>
+              </div>
+          </li>
+          <li class="info-item">
+            <div class="info-item-header">
+              <span>Southwest Petroleum University — B.S. in Electronic Information Science and Technology</span>
+              <span class="info-date">2011 – 2015</span>
+            </div>
+            <div class="info-sub">Chengdu, China</div>
+          </li>
+        </ul>
+
+
+      </section>
+
+      <!-- PUBLICATIONS (自动根据 data/publications.js 渲染) -->
+      <section id="page-publications" class="page-section">
+        <h1 class="page-title">Publications &amp; Presentations</h1>
+        <p style="font-size:0.9rem; color:var(--text-muted);">
+          * corresponding author. Click any tag below to filter.
+        </p>
+        <div class="filter-bar" id="pubFilterBar" role="tablist" aria-label="Filter publications"></div>
+        <ul class="pub-list" id="pubList"></ul>
+        <div class="pagination" id="pubPagination"></div>
+      </section>
+
+      <!-- RESEARCH (自动根据 data/research.js 渲染) -->
+      <section id="page-research" class="page-section">
+        <div id="researchOverview">
+          <h1 class="page-title">Research</h1>
+          <p>
+            Below are the main research themes I pursue. Click any card to open a dedicated subpage with
+            background, methodology, and related publications.
+          </p>
+          <div class="research-grid" id="researchGrid"></div>
+        </div>
+        <div id="researchDetail" style="display:none;"></div>
+      </section>
+
+      <!-- CV -->
+      <section id="page-cv" class="page-section">
+        <h1 class="page-title">Curriculum Vitae</h1>
+        <div class="pdf-toolbar">
+          <span id="pdfFileName">resume_chen.pdf (Preview Mode)</span>
+          <div class="pdf-toolbar-actions">
+            <label class="btn btn-primary" for="localPdfInput">Open Local PDF</label>
+            <input type="file" id="localPdfInput" accept="application/pdf" style="display:none;" />
+            <a id="pdfDownloadBtn" class="btn btn-secondary" href="./assets/resume_chen.pdf" download="resume_chen.pdf">Download</a>
+            <a id="pdfOpenTabBtn" class="btn btn-secondary" href="./assets/resume_chen.pdf" target="_blank" rel="noopener">New Tab</a>
+          </div>
+        </div>
+        <div class="pdf-stage">
+          <iframe id="pdfFrame" class="pdf-frame" title="CV PDF Viewer"></iframe>
+          <div id="a4Fallback" class="a4-preview">
+            <div class="a4-note">Showing formatted A4 preview of <strong>resume_chen.pdf</strong>. Place the file at <code>./assets/resume_chen.pdf</code> or click <strong>Open Local PDF</strong> to view the native PDF.</div>
+            <h3>Pengcheng CHEN</h3>
+            <div class="a4-subtitle">Lecturer · Southwest Petroleum University</div>
+            <div class="a4-contact">
+              No.8 Xindu Ave. - Xindu district, Chengdu, China &nbsp;|&nbsp;
+              chenpengcheng66@outlook.com &nbsp;|&nbsp;
+              https://chenpengcheng66.github.io/
+            </div>
+
+            <div class="a4-section-title">Education</div>
+            <div class="a4-row"><strong>Sun Yat-Sen University — Ph.D. Geophysics</strong><span class="date">Zhuhai, China · 2021–2025</span></div>
+            <div class="a4-row-sub">Advisor: Prof. Shaoping Lu · Co-advisor: Assoc. Prof. Chen Cai</div>
+            <div class="a4-row"><strong>Southwest Petroleum University — M.S.E. Software Engineering</strong><span class="date">Chengdu, China · 2017–2020</span></div>
+            <div class="a4-row-sub">Advisor: Prof. Bo Peng · Co-advisor: Assoc. Prof. Quan Zhang</div>
+            <div class="a4-row"><strong>Southwest Petroleum University — B.S. Electronic Information Science and Technology</strong><span class="date">Chengdu, China · 2011–2015</span></div>
+
+            <div class="a4-section-title">Academic Experience</div>
+            <div class="a4-row"><strong>Southwest Petroleum University — Lecturer</strong><span class="date">Aug. 2025–Present</span></div>
+            <div class="a4-row-sub">School of Computer Science and Software Engineering, Chengdu, China</div>
+            <div class="a4-row"><strong>University of Electronic Science and Technology of China — Research Associate</strong><span class="date">Jul. 2020–Aug. 2021</span></div>
+            <div class="a4-row-sub">School of Resources and Environment, Chengdu, China</div>
+
+            <div class="a4-section-title">Teaching Experience</div>
+            <div class="a4-row"><span>Parallel algorithm programming (Lecturer)</span><span class="date">Fall 2026</span></div>
+            <div class="a4-row"><span>Parallel processing and distributed systems (Lecturer)</span><span class="date">Fall 2026</span></div>
+            <div class="a4-row"><span>High performance computing (Lecturer)</span><span class="date">Spring 2026</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="page-contact" class="page-section">
+        <h1 class="page-title">Contact</h1>
+        <p>Feel free to reach out for research collaboration, academic discussion, or student supervision inquiries.</p>
+        <ul class="info-list" style="margin-top:1.25rem;">
+          <li class="info-item">
+            <div class="info-item-header"><span>Office Address</span></div>
+            <div class="info-sub">
+              School of Computer Science and Software Engineering<br />
+              Southwest Petroleum University<br />
+              No. 8 Xindu Ave., Xindu District, Chengdu, China
+            </div>
+          </li>
+          <li class="info-item">
+            <div class="info-item-header"><span>Online Profiles</span></div>
+            <div class="info-sub">
+              GitHub: <a href="https://github.com/chenpengcheng66" target="_blank" rel="noopener">github.com/chenpengcheng66</a><br />
+              Google Scholar: <a href="https://scholar.google.com.hk/citations?user=zns2BjIAAAAJ&hl=zh-CN" target="_blank" rel="noopener">https://scholar.google.com.hk/citations?user=zns2BjIAAAAJ&hl=zh-CN</a><br />
+              Homepage: <a href="https://chenpengcheng66.github.io/" target="_blank" rel="noopener">chenpengcheng66.github.io</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    &copy; 2026 Pengcheng CHEN &middot; Southwest Petroleum University
+  </footer>
+
+  <!-- 先加载数据文件，再加载逻辑 -->
+  <script src="./data/publications.js"></script>
+  <script src="./data/research.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
